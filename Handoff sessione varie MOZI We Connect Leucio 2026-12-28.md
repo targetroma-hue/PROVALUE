@@ -50,13 +50,13 @@
 
 ## 4. ITALA S.r.l., nota integrativa e verbale al 31/12/2025 (aggiornamento del 30/12/2026)
 
-File: «Nota integrativa bilancio ITALA 2025-12-31 rev_1.docx» e «Verbale assemblea ordinaria ITALA 2026-11-30 rev_1.docx», con modifiche in rosso e cancellazioni barrate.
+File vigenti: «Nota integrativa bilancio ITALA 2025-12-31 rev_2.docx» e «Verbale assemblea ordinaria ITALA 2026-11-30 rev_2.docx», con modifiche in rosso e cancellazioni barrate. La rev_1 è superata: indicava la prima convocazione e un motivo del ritardo proposto. Secondo il committente la prima convocazione del 30/04/2026 è andata deserta e l'approvazione avviene in seconda; nessun richiamo al maggior termine.
 
 Punti aperti:
 
 - vertenza Viola: verificare l'iscrizione del debito al 31/12/2025 e l'eventuale firma della transazione da 43.000 €, da cui dipendono le dichiarazioni «nessuna» su passività potenziali e fatti di rilievo;
 - differenza di 7.306 € nella voce B7, il cui dettaglio esclude i compensi degli amministratori, a fronte del compenso dichiarato nullo;
-- motivo del ritardo nell'approvazione, da confermare con l'amministratore;
+- avviso di convocazione e prova della diserzione del 30/04/2026 da tenere agli atti; verificare che cosa preveda lo statuto sulla seconda convocazione;
 - decrementi di 12.600 € e 21.235 € da riscontrare sul libro cespiti;
 - non corretti perché non richiesti: dettagli A5, B6, B7, B8, B10 e B14, classificazione dei contributi di 8.389 €, quota del mutuo oltre cinque anni;
 - nomina del revisore o del sindaco ai sensi dell'art. 2477 c.c., non inserita nel verbale;
