@@ -4,6 +4,8 @@
 
 | Data | Pratica | Adempimento |
 |---|---|---|
+| 30/12/2026 (scaduto) | ITALA | Deposito del bilancio approvato il 30/11/2026 (deposito non risultante dagli atti della sessione); sanzione ridotta a un terzo se eseguito entro il 29/01/2027 (art. 2630 c.c.) |
+| 30/12/2026 (scaduto) | ITALA | Nomina del revisore o del sindaco (art. 2477 c.c.), se non già in carica |
 | 31/12/2026 | Leucio / Modulhouse | Termine della diffida al rilascio dell'immobile di Via dei Giardini Reali n. 86 |
 | 31/12/2026 | MOZI / ZES unica | Consegna e attivazione di server e licenza, con verbale |
 | 03/01/2027 - 17/01/2027 | MOZI / ZES unica | Comunicazione integrativa, a pena di decadenza (il 17/01/2027 è domenica) |
